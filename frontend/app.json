@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Assignment Tracker",
+    "slug": "assignment-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f7f7f4"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.assignmenttracker.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9906c019-4781-485d-a1d9-2f62b1e403c9"
+      }
+    }
+  }
+}
